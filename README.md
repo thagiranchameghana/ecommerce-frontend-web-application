@@ -21,5 +21,4 @@ It provides a complete shopping flow with product listing, cart management, chec
 - LocalStorage
 
 
-   ```bash
-   git clone https://github.com/yourusername/ecommerce-frontend.git
+
